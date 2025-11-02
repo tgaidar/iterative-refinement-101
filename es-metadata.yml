@@ -1,0 +1,10 @@
+schemaVersion: 0.0.1
+isProduction: false
+accountableOwners:
+  directOwners:
+  - tamaragaidar@microsoft.com
+  - amiteliyahu@microsoft.com
+routing:
+  defaultAreaPath:
+    org: tamaragaidar-research
+    path: GenAI Camp

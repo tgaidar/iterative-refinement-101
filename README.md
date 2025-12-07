@@ -1,6 +1,6 @@
 # LLM As Judge Tutorial
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/tamaragaidar_microsoft/iterative-refinement-101)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/tgaidar/iterative-refinement-101)
 
 This project demonstrates how to use LLMs for iterative refinement of data extraction tasks. It extracts CVE (Common Vulnerabilities and Exposures) information from Adobe security bulletins and uses an LLM as a judge to evaluate and improve the extraction quality through multiple iterations.
 
@@ -49,7 +49,7 @@ The notebook implements a three-stage process:
 2. **Installation**
    ```bash
    # Clone the repository
-   git clone https://github.com/tamaragaidar_microsoft/iterative-refinement-101.git
+   git clone https://github.com/tgaidar/iterative-refinement-101.git
    cd iterative-refinement-101
 
    # Create virtual environment

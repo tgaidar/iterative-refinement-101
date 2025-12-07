@@ -1,5 +1,7 @@
 # LLM As Judge Tutorial
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/tamaragaidar_microsoft/iterative-refinement-101)
+
 This project demonstrates how to use LLMs for iterative refinement of data extraction tasks. It extracts CVE (Common Vulnerabilities and Exposures) information from Adobe security bulletins and uses an LLM as a judge to evaluate and improve the extraction quality through multiple iterations.
 
 ## Overview
